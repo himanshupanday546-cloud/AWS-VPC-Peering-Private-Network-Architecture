@@ -1,0 +1,6 @@
+aws_region     = "ap-south-1"
+student_name   = "Your Name"
+admin_cidr     = "203.0.113.10/32" # REPLACE with your actual public IPv4 /32
+ssh_public_key = "ssh-ed25519 AAAA... replace-with-your-public-key"
+instance_type  = "t3.micro"
+enable_peering = false
